@@ -1,0 +1,30 @@
+# OS & Finder / Explorer metadata
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Editor & IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs, temporary & backup files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
+*.zip
+*backup*
+
+# Cache & dependencies
+.cache/
+node_modules/
+
+# Excluded unused or incomplete files (kept locally only)
+04087840500-e2.jpg
+project04.html
+submit.php
